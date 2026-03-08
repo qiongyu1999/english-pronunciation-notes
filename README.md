@@ -1,0 +1,71 @@
+# English Pronunciation Notes
+
+This repository is used to practice English pronunciation and vocabulary.
+
+## OpenClaw Article - Bold Words (US IPA)
+
+- commotion /kəˈmoʊʃn/
+- allegation /ˌæləˈɡeɪʃn/
+- consciousness /ˈkɑːnʃəsnəs/
+- breakdown /ˈbreɪkdaʊn/
+- autonomous /ɔˈtɑːnəməs/
+- digital /ˈdɪdʒɪtl/
+- integrating /ˈɪntɪˌɡreɪtɪŋ/
+- scan /skæn/
+- browse /braʊz/
+- formerly /ˈfɔːrmərli/
+- Anthropic /ænˈθrɑːpɪk/
+- impersonation /ɪmˌpɜːrsəˈneɪʃn/
+- cybercriminals /ˈsaɪbərˌkrɪmɪnəlz/
+- infostealer /ˈɪnfoʊˌstiːlər/
+- infected /ɪnˈfektɪd/
+- looting /ˈluːtɪŋ/
+- credentials /krəˈdenʃəlz/
+- cryptographic /ˌkrɪptəˈɡræfɪk/
+- compromised /ˈkɑːmprəˌmaɪzd/
+- pivot /ˈpɪvət/
+- takeover /ˈteɪkˌoʊvər/
+- profiling /ˈproʊfaɪlɪŋ/
+- adversaries /ˈædvərˌseriz/
+- supply-chain /səˈplaɪ tʃeɪn/
+- squarely /ˈskwerli/
+- emerging /ɪˈmɜːrdʒɪŋ/
+- increasingly /ɪnˈkriːsɪŋli/
+- hardened /ˈhɑːrdnd/
+- wishful /ˈwɪʃfl/
+- over-eager /ˌoʊvər ˈiːɡər/
+- adventurous /ədˈventʃərəs/
+- regulators /ˈreɡjəˌleɪtərz/
+- prompt /prɑːmpt/
+- exposed /ɪkˈspoʊzd/
+- processes /ˈprɑːsesɪz/
+- bigger picture /ˈbɪɡər ˈpɪktʃər/
+- comforting /ˈkʌmfərtɪŋ/
+- misconfigured /ˌmɪskənˈfɪɡjərd/
+- guardrails /ˈɡɑːrdreɪlz/
+- unable /ʌnˈeɪbl/
+- authority /əˈθɔːrəti/
+- deploy /dɪˈplɔɪ/
+- experimental /ɪkˌsperɪˈmentl/
+- privileged /ˈprɪvəlɪdʒd/
+- immature /ˌɪməˈtʃʊr/
+- dubious /ˈduːbiəs/
+- endpoint /ˈendpɔɪnt/
+- specifically /spəˈsɪfɪkli/
+- conservative /kənˈsɜːrvətɪv/
+- self-hosted /ˌself ˈhoʊstɪd/
+- durable /ˈdʊrəbl/
+- sandboxed /ˈsændˌbɑːkst/
+- egress /ˈiːɡres/
+- tightly scoped /ˈtaɪtli skoʊpt/
+- installation /ˌɪnstəˈleɪʃn/
+- registries /ˈredʒɪstriz/
+- provenance /ˈprɑːvənəns/
+- periodically /ˌpɪriˈɑːdɪkli/
+- especially /ɪˈspeʃəli/
+- ingesting /ɪnˈdʒestɪŋ/
+- snapshots /ˈsnæpʃɑːts/
+- credential-rotation playbook /krəˈdenʃəl roʊˈteɪʃn ˈpleɪbʊk/
+- rehearse /rɪˈhɜːrs/
+- anti-malware /ˌæntiˈmælwer/
+- malware /ˈmælwer/
