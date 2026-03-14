@@ -2,73 +2,73 @@
 
 This repository is used to practice English pronunciation and vocabulary.
 
-## OpenClaw Article - Bold Words (US IPA)
+## OpenClaw Article - Bold Words (Write 3 Times)
 
-- commotion /kəˈmoʊʃn/
-- allegation /ˌæləˈɡeɪʃn/
-- consciousness /ˈkɑːnʃəsnəs/
-- breakdown /ˈbreɪkdaʊn/
-- autonomous /ɔˈtɑːnəməs/
-- digital /ˈdɪdʒɪtl/
-- integrating /ˈɪntɪˌɡreɪtɪŋ/
-- scan /skæn/
-- browse /braʊz/
-- formerly /ˈfɔːrmərli/
-- Anthropic /ænˈθrɑːpɪk/
-- impersonation /ɪmˌpɜːrsəˈneɪʃn/
-- cybercriminals /ˈsaɪbərˌkrɪmɪnəlz/
-- infostealer /ˈɪnfoʊˌstiːlər/
-- infected /ɪnˈfektɪd/
-- looting /ˈluːtɪŋ/
-- credentials /krəˈdenʃəlz/
-- cryptographic /ˌkrɪptəˈɡræfɪk/
-- compromised /ˈkɑːmprəˌmaɪzd/
-- pivot /ˈpɪvət/
-- takeover /ˈteɪkˌoʊvər/
-- profiling /ˈproʊfaɪlɪŋ/
-- adversaries /ˈædvərˌseriz/
-- supply-chain /səˈplaɪ tʃeɪn/
-- squarely /ˈskwerli/
-- emerging /ɪˈmɜːrdʒɪŋ/
-- increasingly /ɪnˈkriːsɪŋli/
-- hardened /ˈhɑːrdnd/
-- wishful /ˈwɪʃfl/
-- over-eager /ˌoʊvər ˈiːɡər/
-- adventurous /ədˈventʃərəs/
-- regulators /ˈreɡjəˌleɪtərz/
-- prompt /prɑːmpt/
-- exposed /ɪkˈspoʊzd/
-- processes /ˈprɑːsesɪz/
-- bigger picture /ˈbɪɡər ˈpɪktʃər/
-- comforting /ˈkʌmfərtɪŋ/
-- misconfigured /ˌmɪskənˈfɪɡjərd/
-- guardrails /ˈɡɑːrdreɪlz/
-- unable /ʌnˈeɪbl/
-- authority /əˈθɔːrəti/
-- deploy /dɪˈplɔɪ/
-- experimental /ɪkˌsperɪˈmentl/
-- privileged /ˈprɪvəlɪdʒd/
-- immature /ˌɪməˈtʃʊr/
-- dubious /ˈduːbiəs/
-- endpoint /ˈendpɔɪnt/
-- specifically /spəˈsɪfɪkli/
-- conservative /kənˈsɜːrvətɪv/
-- self-hosted /ˌself ˈhoʊstɪd/
-- durable /ˈdʊrəbl/
-- sandboxed /ˈsændˌbɑːkst/
-- egress /ˈiːɡres/
-- tightly scoped /ˈtaɪtli skoʊpt/
-- installation /ˌɪnstəˈleɪʃn/
-- registries /ˈredʒɪstriz/
-- provenance /ˈprɑːvənəns/
-- periodically /ˌpɪriˈɑːdɪkli/
-- especially /ɪˈspeʃəli/
-- ingesting /ɪnˈdʒestɪŋ/
-- snapshots /ˈsnæpʃɑːts/
-- credential-rotation playbook /krəˈdenʃəl roʊˈteɪʃn ˈpleɪbʊk/
-- rehearse /rɪˈhɜːrs/
-- anti-malware /ˌæntiˈmælwer/
-- malware /ˈmælwer/
+- commotion commotion commotion
+- allegation allegation allegation
+- consciousness consciousness consciousness
+- breakdown breakdown breakdown
+- autonomous autonomous autonomous
+- digital digital digital
+- integrating integrating integrating
+- scan scan scan
+- browse browse browse
+- formerly formerly formerly
+- Anthropic Anthropic Anthropic
+- impersonation impersonation impersonation
+- cybercriminals cybercriminals cybercriminals
+- infostealer infostealer infostealer
+- infected infected infected
+- looting looting looting
+- credentials credentials credentials
+- cryptographic cryptographic cryptographic
+- compromised compromised compromised
+- pivot pivot pivot
+- takeover takeover takeover
+- profiling profiling profiling
+- adversaries adversaries adversaries
+- supply-chain supply-chain supply-chain
+- squarely squarely squarely
+- emerging emerging emerging
+- increasingly increasingly increasingly
+- hardened hardened hardened
+- wishful wishful wishful
+- over-eager over-eager over-eager
+- adventurous adventurous adventurous
+- regulators regulators regulators
+- prompt prompt prompt
+- exposed exposed exposed
+- processes processes processes
+- bigger picture bigger picture bigger picture
+- comforting comforting comforting
+- misconfigured misconfigured misconfigured
+- guardrails guardrails guardrails
+- unable unable unable
+- authority authority authority
+- deploy deploy deploy
+- experimental experimental experimental
+- privileged privileged privileged
+- immature immature immature
+- dubious dubious dubious
+- endpoint endpoint endpoint
+- specifically specifically specifically
+- conservative conservative conservative
+- self-hosted self-hosted self-hosted
+- durable durable durable
+- sandboxed sandboxed sandboxed
+- egress egress egress
+- tightly scoped tightly scoped tightly scoped
+- installation installation installation
+- registries registries registries
+- provenance provenance provenance
+- periodically periodically periodically
+- especially especially especially
+- ingesting ingesting ingesting
+- snapshots snapshots snapshots
+- credential-rotation playbook credential-rotation playbook credential-rotation playbook
+- rehearse rehearse rehearse
+- anti-malware anti-malware anti-malware
+- malware malware malware
 
 ## 7-Day Shadowing Plan
 
